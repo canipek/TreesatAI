@@ -189,8 +189,7 @@ members.
 
 ## Author
 
-**Can İpek** (Student No. 255B7005)
-Advisor: **Gökhan Bilgin**
+**Can İpek**
 Remote Sensing / Image Processing course project.
 
 ## License
